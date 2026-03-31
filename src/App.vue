@@ -1,6 +1,20 @@
 <script setup lang="ts">
 import { RouterLink, RouterView } from 'vue-router'
 import HelloWorld from './components/HelloWorld.vue'
+
+// We use 'scoped' for styles, cause it litearlly is scoped.
+// If you import a component and use it (e.g. <HelloWorld/>),
+// then the style of that component will apply to EVERY element in your
+// template.
+//
+// Thats why we do scoped, cause that's what it's supposed to be.
+// It encloses the styles inside the component, rather than leaking it out.
+// I mean, its obvious! This is literally what you want!
+//
+// You already assume that the style from a component will just be
+// trapped inside that component, it will be encapsulated.
+//
+// But that doesnt. Sooo, we do 'scoped' to actually make it trapped.
 </script>
 
 <template>
