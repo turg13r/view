@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <link rel="stylesheet" href="./src/test.css">
+
+    <title>Vite app 2!</title>
+  </head>
+
+  <body>
+
+    <div id="app2">
+      <header>
+        <span>Hello!</span>
+      </header>
+
+      <main>
+        <h1>Hello, my name is {{name}}!</h1>
+        <p> im learning vue</p>
+        <p><p> Does {{test}} work? </p></span>
+        <span v-html="html_test1"></span>
+        <span>HELLOO!!</span>
+        <span v-html="html_button1"></span>
+
+        <div id="anotherone">
+
+        </div>
+
+      </main>
+
+      <footer>
+        <p>Uhh footer</p>
+      </footer>
+
+    </div>
+    <script type="module" src="/src/test.ts">
+    <script> 
+      const {createApp, ref} = Vue 
+
+      createApp({
+        setup(){
+          const testing = ref("This is a test by anotherone!")
+          return {testing}
+        } 
+      }).mount("#anotherone")
+    </script>
+    </script>
+  </body>
+</html>
