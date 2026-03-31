@@ -4,10 +4,29 @@
     <meta charset="UTF-8">
     <link rel="icon" href="/favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+
     <title>Vite App</title>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+
+    <div id="app">
+      <header>
+        <span>Hello!</span>
+      </header>
+
+      <main>
+        <h1>Hello, my name is {{name}}!</h1>
+        <p> im learning vue</p>
+      </main>
+
+      <footer>
+        <p>Uhh footer</p>
+      </footer>
+
+    </div>
+    <script type="module" src="/src/test.ts">
+    </script>
   </body>
 </html>
